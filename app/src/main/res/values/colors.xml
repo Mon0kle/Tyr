@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue_indigo">#283593</color>
+    <color name="blue_midnight">#0D47A1</color>
+    <color name="tyr_background">#121212</color>
+    <color name="tyr_primary">#6C2FFE</color>
+    <color name="tyr_accent">#3BFB91</color>
+    <color name="tyr_text_primary">#FFFFFF</color>
+    <color name="tyr_text_secondary">#B3B3B3</color>
+    <color name="tyr_button_text">#DFDFDF</color>
+    <color name="tyr_surface_variant">#49454F</color>
+    <color name="tyr_card_background">#1E1E1E</color>
+    <color name="tyr_surface">#2A2A2A</color>
+    <color name="tyr_stroke">#3A3A3A</color>
+    <color name="tyr_green">#3BFB91</color>
+    <color name="tyr_dropdown">#1F1F1F</color>
+    <color name="tyr_news_card">#1F1F1F</color>
+    <color name="tyr_purple_light">#B799FF</color>
+    <color name="tyr_purple_light_translucent">#29B799FF</color>
+
+</resources>

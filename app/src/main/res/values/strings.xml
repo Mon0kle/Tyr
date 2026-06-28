@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">Tyr</string>
+    <string name="accessibility_service_description">Tyr accessibility service for security testing</string>
+    <string name="select_an_app">Select an App</string>
+    <string name="start_app_chooser">Start</string>
+    <string name="select_version_frida">Select a Version</string>
+    <string name="download_frida">Download</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_section_system">System</string>
+    <string name="settings_reset_dialogs">Reset info dialogs</string>
+    <string name="settings_status_rooted">Rooted</string>
+    <string name="settings_status_not_rooted">Not rooted</string>
+    <string name="settings_status_unknown">Unknown</string>
+    <string name="settings_reset_dialogs_toast">Info dialogs will show again on next launch</string>
+    <string name="settings_version_label">Version</string>
+    <string name="settings_github_label">GitHub</string>
+    <string name="settings_github_value">↗  Monokle</string>
+    <string name="settings_root_access_label">Root access</string>
+    <string name="settings_android_version_label">Android version</string>
+    <string name="settings_device_label">Device</string>
+    <string name="settings_cpu_arch_label">CPU architecture</string>
+    <string name="settings_selinux_label">SELinux</string>
+
+    <!-- Common -->
+    <string name="back_button_desc">Back</string>
+
+    <!-- Welcome -->
+    <string name="welcome_logo_desc">Tyr logo</string>
+    <string name="welcome_headline">Welcome to Tyr</string>
+    <string name="welcome_description">This app is designed to assist auditors during Android mobile security assessments.\n\nIt reproduces common malware techniques to make it easier to identify vulnerabilities and improve the overall security of mobile applications.\n\nBeyond attack simulations, Tyr also includes automation tools to simplify repetitive tasks and streamline the audit process.</string>
+    <string name="welcome_get_started">Get started</string>
+
+    <!-- Info Dialog -->
+    <string name="dialog_info_title">What is this test for ?</string>
+    <string name="dialog_never_show_again">Never show again</string>
+    <string name="dialog_close">Close</string>
+
+    <!-- Home -->
+    <string name="home_title">Home</string>
+    <string name="home_notice_logo_desc">Tyr logo</string>
+    <string name="home_notice_title">Notice</string>
+    <string name="home_notice_body">This tool is for educational purposes only. Never use this app to target devices without explicit permission.</string>
+    <string name="home_tests_title">Tests</string>
+
+    <!-- News -->
+    <string name="news_title">News</string>
+    <string name="news_subtitle">Release notes &amp; updates</string>
+    <string name="news_v100_badge">v1.0.0</string>
+    <string name="news_v100_date">June 2026</string>
+    <string name="news_v100_title">Initial Release</string>
+    <string name="news_v100_body">First version of Tyr, a tool designed to assist auditors during mobile security assessments. This release includes:\n\n•  Accessibility service monitoring\n•  Overlay attack simulation\n•  Screen capture\n•  Frida dynamic instrumentation\n•  Process memory dump</string>
+
+    <!-- Frida -->
+    <string name="frida_title">Frida</string>
+    <string name="frida_description">This module automates the download and startup of frida-server on the device.\n\n•  Select a frida-server version from the list.\n•  Tap Download to fetch and deploy it on the device.\n•  The server will start automatically once the download is complete.</string>
+    <string name="frida_process_not_running">Not running</string>
+    <string name="frida_kill_process">Kill Process</string>
+    <string name="frida_loading_versions">Loading versions…</string>
+    <string name="frida_select_a_version">Select a Version</string>
+    <string name="frida_still_loading_toast">Still loading versions…</string>
+    <string name="frida_select_version_toast">Please select a version</string>
+    <string name="frida_download_complete_toast">Download Complete!</string>
+
+    <!-- Overlay -->
+    <string name="overlay_title">Overlay</string>
+    <string name="overlay_description">To simulate an overlay attack, follow these steps:\n\n•  Grant the \"Draw over other apps\" permission when prompted.\n•  Tap the button below to launch the overlay bubble.\n•  Navigate to the app you want to test — the bubble will float on top of it.\n•  Tap the overlay bubble, if a toast appears, the app is likely vulnerable to a tapjacking / overlay attack.</string>
+    <string name="overlay_launch_button">Launch demo overlay</string>
+    <string name="overlay_bubble_text">Overlay</string>
+    <string name="overlay_permission_denied_toast">Permission denied</string>
+    <string name="overlay_dialog_body">An app with the "Draw over other apps" permission can place any view such as a fake keyboard or an invisible EditText on top of any other app on the screen.\n\nThe user believes they are typing sensitive data (passwords, card numbers, PINs) into the legitimate app, but the input is actually captured by the overlay layer underneath.\n\nThis test simply checks whether the targeted app detects or blocks overlay attacks.</string>
+
+    <!-- Screenshot -->
+    <string name="screenshot_title">Screenshot</string>
+    <string name="screenshot_description">To simulate a screen capture attack, follow these steps:\n\n•  Tap the button below to start the capture service.\n•  Navigate to the app you want to test.\n•  Open the notification and tap \"Take Screenshot\" to capture the current screen.</string>
+    <string name="screenshot_no_data">No capture data yet</string>
+    <string name="screenshot_activate_button">Activate capture service</string>
+    <string name="screenshot_service_started_toast">Service Started! Use the notification to capture.</string>
+    <string name="screenshot_dialog_body">An app running in the background can request screen capture permission and silently take screenshots of any other app on the device.\n\nThis technique is used by malware to steal sensitive data that cannot be copied, such as QR codes, virtual PIN pads, OTP codes, or account balances, by simply capturing what is displayed on screen.\n\nThis test checks whether the target app has protection against screen capture attacks.</string>
+
+    <!-- Memory Dump -->
+    <string name="memory_dump_title">Memory Dump</string>
+    <string name="memory_dump_description">This module dumps the memory of a running process.\n\n•  Select the target process from the list.\n•  Tap Extract to dump its memory.</string>
+    <string name="memory_dump_extract">Extract</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_title">Accessibility</string>
+    <string name="accessibility_instruction">To begin the simulation, select a target application. The accessibility service will then attempt to monitor the selected app\'s UI events.</string>
+    <string name="accessibility_export_data">Export data</string>
+    <string name="accessibility_stop_logs">Stop logs</string>
+    <string name="accessibility_tab_event">Event</string>
+    <string name="accessibility_tab_view_id">View ID</string>
+    <string name="accessibility_tab_all_views">AllViews</string>
+    <string name="accessibility_logging_stopped_toast">Logging stopped.</string>
+    <string name="accessibility_export_failed_toast">Export failed</string>
+    <string name="accessibility_enable_service_toast">Please enable accessibility</string>
+    <string name="accessibility_dialog_body">This test uses Android\'s Accessibility Service to simulate how malware silently monitors your device.\n\nOnce enabled, the service will attempt to capture any sensitive data displayed on screen including passwords, credit card numbers, OTP codes, and personal information across all apps you interact with.\n\nThe goal is to demonstrate how much an app with accessibility permissions can see.</string>
+
+    <!-- App Chooser -->
+    <string name="appchooser_choose_an_app">Choose an App</string>
+    <string name="chooser_still_loading_toast">Still loading list…</string>
+
+    <!-- Log Headers -->
+    <string name="log_header_date">Date</string>
+    <string name="log_header_data">Data</string>
+    <string name="log_header_event_type">Event Type</string>
+    <string name="log_header_log_type">Log Type</string>
+    <string name="log_header_id">ID</string>
+
+    <!-- Screen Capture Service (Notification) -->
+    <string name="notification_capture_title">Tyr Security Lab</string>
+    <string name="notification_capture_text">Screen monitoring active</string>
+    <string name="notification_action_screenshot">Take Screenshot</string>
+    <string name="notification_action_quit">Quit</string>
+    <string name="capture_close_drawer_toast">Close the notification drawer, screenshot in 3s</string>
+    <string name="capture_saved_toast">Screenshot saved to Gallery</string>
+
+    <!-- Test Adapter -->
+    <string name="test_root_required_toast">Root access is required for this feature</string>
+
+</resources>

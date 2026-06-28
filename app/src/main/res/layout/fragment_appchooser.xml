@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/tyr_background"
+    android:orientation="vertical"
+    android:paddingHorizontal="20dp"
+    android:paddingBottom="12dp">
+
+    <!-- App selector dropdown button -->
+    <LinearLayout
+        android:id="@+id/buttonChooseApp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_selector_frida"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/textSelectedApp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/select_an_app"
+            android:textColor="@color/tyr_text_primary"
+            android:textSize="16sp" />
+
+        <ImageView
+            android:id="@+id/chevronIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_arrow_down"
+            app:tint="@color/tyr_text_primary" />
+    </LinearLayout>
+
+    <!-- Inline dropdown list — shown below the button when open -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/dropdownRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+        android:layout_marginTop="4dp"
+        android:background="@color/tyr_dropdown"
+        android:clipToPadding="false"
+        android:paddingVertical="8dp"
+        android:scrollbars="vertical"
+        android:visibility="gone" />
+
+    <!-- Hidden views kept for binding compatibility -->
+    <TextView
+        android:id="@+id/activityTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/appchooser_choose_an_app"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/buttonStart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/tyr_primary"
+        android:text="@string/start_app_chooser"
+        android:textAllCaps="false"
+        android:textColor="@color/tyr_text_primary"
+        android:visibility="gone" />
+
+</LinearLayout>

@@ -1,0 +1,32 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="8dp"
+    android:background="@color/tyr_background"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false">
+
+    <!-- Date / Timestamp -->
+    <TextView
+        android:text="@string/log_header_date"
+        android:textStyle="bold"
+        android:textSize="12sp"
+        android:textColor="@color/tyr_text_secondary"
+        android:gravity="start"
+        android:layout_weight="1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content" />
+
+    <!-- Event Type -->
+    <TextView
+        android:text="@string/log_header_id"
+        android:textStyle="bold"
+        android:textSize="12sp"
+        android:textColor="@color/tyr_text_secondary"
+        android:gravity="center"
+        android:layout_weight="1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

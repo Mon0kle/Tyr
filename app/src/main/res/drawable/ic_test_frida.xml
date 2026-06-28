@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Frida's reversed "R" glyph, scaled/centered into the 24x24 icon box -->
+    <group
+        android:translateX="-18.08"
+        android:translateY="2"
+        android:scaleX="0.5128"
+        android:scaleY="0.5128">
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M51.4,39H41.3l8.4,-12.9c-4.8,-2.3 -7.4,-6.5 -7.4,-12.6C42.3,4.8 48.2,0 58.5,0H76v39h-9V28h-8.5h-0.8L51.4,39zM67,20V7h-8.5c-4.9,0 -7.7,2 -7.7,6.4c0,4.5 2.8,6.6 7.7,6.6H67z" />
+    </group>
+</vector>

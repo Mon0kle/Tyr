@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Tyr" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/tyr_primary</item>
+        <item name="colorPrimaryVariant">@color/tyr_primary</item>
+        <item name="colorOnPrimary">@color/tyr_text_primary</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/tyr_accent</item>
+        <item name="colorOnSecondary">@color/tyr_background</item>
+
+        <!-- Background and surface -->
+        <item name="android:colorBackground">@color/tyr_background</item>
+        <item name="colorSurface">@color/tyr_card_background</item>
+        <item name="colorOnSurface">@color/tyr_text_primary</item>
+        <item name="colorSurfaceVariant">@color/tyr_card_background</item>
+        <item name="colorOnSurfaceVariant">@color/tyr_text_secondary</item>
+
+        <!-- Status bar and navigation bar -->
+        <item name="android:statusBarColor">@color/tyr_background</item>
+        <item name="android:navigationBarColor">@color/tyr_background</item>
+
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/tyr_text_primary</item>
+        <item name="android:textColorSecondary">@color/tyr_text_secondary</item>
+
+        <!-- Typography -->
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+</resources>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/et_api_key"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="API key"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/et_app_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="App ID (1:...:android:...)"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/et_project_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Project ID"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/et_bucket"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Storage bucket (example.appspot.com)"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/et_rtdb_url"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="RTDB URL (https://your-db.firebaseio.com)"
+            android:inputType="textUri" />
+
+        <EditText
+            android:id="@+id/et_firestore_path"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Firestore collection path (e.g. users)"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/et_function_url"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Cloud Function URL (optional)"
+            android:inputType="textUri" />
+
+        <Button
+            android:id="@+id/btn_run_checks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Run Checks"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:id="@+id/tv_results"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Results will appear here."
+            android:layout_marginTop="12dp"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>
